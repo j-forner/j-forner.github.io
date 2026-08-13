@@ -1,0 +1,38 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("#refs .csl-entry").forEach(function (entry) {
+    const walker = document.createTreeWalker(
+      entry,
+      NodeFilter.SHOW_TEXT
+    );
+
+    const nodes = [];
+    let node;
+
+    while (node = walker.nextNode()) {
+      nodes.push(node);
+    }
+
+    nodes.forEach(function (textNode) {
+      const text = textNode.nodeValue;
+
+      if (text.includes("Forner, J.")) {
+        const parts = text.split("Forner, J.");
+        const fragment = document.createDocumentFragment();
+
+        parts.forEach(function (part, index) {
+          if (index > 0) {
+            const strong = document.createElement("strong");
+            strong.textContent = "Forner, J.";
+            fragment.appendChild(strong);
+          }
+
+          fragment.appendChild(document.createTextNode(part));
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+      }
+    });
+  });
+});
+</script>

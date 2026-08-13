@@ -1,0 +1,84 @@
+---
+title: ""
+---
+
+::: {.columns}
+
+::: {.column width="25%"}
+
+<img src="headshot.jpg" alt="" style="width: 100%; max-width: 160px;">
+
+<div style="line-height: 1.5;">
+
+<a href="https://github.com/j-forner"
+   style="color: black !important; text-decoration: none !important;">
+<i class="bi bi-github"></i>&nbsp; GitHub
+</a><br>
+
+<a href="https://www.linkedin.com/in/jackson-forner/"
+   style="color: black !important; text-decoration: none !important;">
+<i class="bi bi-linkedin"></i>&nbsp; LinkedIn
+</a><br>
+
+<a href="mailto:jforner@smu.edu"
+   style="color: black !important; text-decoration: none !important;">
+<i class="bi bi-envelope"></i>&nbsp; Email
+</a><br>
+
+<a href="https://scholar.google.com/citations?user=IgZOofwAAAAJ&hl=en&authuser=1&oi=ao"
+   style="color: black !important; text-decoration: none !important;">
+<i class="bi bi-mortarboard"></i>&nbsp; Google Scholar
+</a><br>
+
+<a href="cv.pdf"
+   style="color: black !important; text-decoration: none !important;">
+<i class="bi bi-file-earmark-person"></i>&nbsp; CV
+</a>
+
+</div>
+
+
+:::
+
+::: {.column width="75%"}
+
+<span style="font-size: 2em; font-weight: 600;">Jackson Forner</span>  
+**Ph.D. Candidate in Operations Research**  
+Southern Methodist University
+
+## About
+I am a final-year Ph.D. candidate (expected December 2026) studying decision-aware learning techniques for linear programs. I am jointly advised by [Dr. Miju Ahn](https://people.smu.edu/mijua/) and [Dr. Harsha Gangammanavar](https://gjharsha.github.io) and am currently on the industry job market looking for positions in operations research, optimization, data science, or quantitative finance.
+
+## Research Interests
+
+Predict-then-Optimize · Contextual Optimization · Machine Learning · D.C. Programming · Chance-Constrained Programming
+
+## Experience
+
+- Data Science Intern at Toyota Financial Services, May 2026 - August 2026
+
+- Quality Analytics Part-Time Student at John Deere, February 2023 - August 2024
+
+- Data Science Intern at Vinli Inc., June 2022 - January 2023
+
+- Teaching Assistant for Operations Research (OREM 3360), Spring 2023
+
+- Teaching Assistant for Advanced Operations Research (OREM 5364), Fall 2022
+
+
+## Awards
+
+- $1^{\text{st}}$ place at the Research \& Innovation Week Poster Session at Southern Methodist University in the Operations Research \& Engineering Management group (March 2025)
+
+- Dean's List honors at the University of Texas at Dallas (December 2017 - May 2019)
+
+- Academic Excellence Scholarship (full-tuition scholarship) for undergraduate studies at the University of Texas at Dallas (August 2017 -- May 2020) 
+    
+
+## Personal Interests
+
+In my free time, I enjoy playing board games, reading, learning languages, traveling, and spending time with my wife and newborn son.
+
+:::
+
+:::

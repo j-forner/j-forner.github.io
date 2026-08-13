@@ -1,0 +1,16 @@
+project:
+  type: website
+
+website:
+  title: "Jackson Forner"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+
+format:
+  html:
+    theme: cosmo
+    toc: true

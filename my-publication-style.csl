@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl"
+       version="1.0"
+       default-locale="en-US">
+
+  <info>
+    <title>Personal Publication List</title>
+    <id>http://www.example.com/styles/personal-publication-list</id>
+    <link href="http://www.example.com/styles/personal-publication-list"
+          rel="self"/>
+    <updated>2026-08-13T00:00:00+00:00</updated>
+  </info>
+
+  <!-- Citation style -->
+  <citation>
+    <layout prefix="[" suffix="]">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliography -->
+  <bibliography
+      hanging-indent="true"
+      entry-spacing="1"
+      line-spacing="1">
+
+    <!--
+      Working papers (CSL type = manuscript) first,
+      followed by publications (CSL type = article).
+      Within each type, newest publications come first.
+    -->
+    <sort>
+      <key variable="type" sort="descending"/>
+      <key variable="issued" sort="descending"/>
+      <key variable="author"/>
+      <key variable="title"/>
+    </sort>
+
+    <layout suffix=".">
+
+      <!-- Authors -->
+      <names variable="author">
+        <name
+          name-as-sort-order="all"
+          sort-separator=", "
+          initialize-with=". "
+          delimiter=", "
+          and="text"/>
+      </names>
+
+      <!-- Year -->
+      <date variable="issued"
+            prefix=" ("
+            suffix="). ">
+        <date-part name="year"/>
+      </date>
+
+      <!-- Paper title -->
+      <text variable="title"
+            font-style="italic"
+            suffix=". "/>
+
+      <!-- Label working papers -->
+      <choose>
+        <if type="manuscript">
+          <text value="Working paper"
+                suffix=". "/>
+        </if>
+      </choose>
+
+      <!-- Journal / venue -->
+      <group delimiter=", "
+             suffix=". ">
+        <text variable="container-title"/>
+        <text variable="volume"/>
+        <text variable="issue"
+              prefix="("
+              suffix=")"/>
+        <text variable="page"/>
+      </group>
+
+    </layout>
+  </bibliography>
+
+</style>

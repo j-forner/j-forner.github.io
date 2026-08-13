@@ -1,0 +1,12 @@
+---
+title: "Publications"
+bibliography: references.bib
+csl: my-publication-style.csl
+nocite: |
+  @*
+link-bibliography: true
+include-in-header: bold-author.html
+---
+
+::: {#refs}
+:::
