@@ -1,0 +1,64 @@
+/* ================================
+   General profile styling
+   ================================ */
+
+/* Name */
+.profile-name {
+  font-size: 2em;
+  font-weight: 700;
+}
+
+/* Profile photo */
+.profile-photo {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+}
+
+/* Social/contact links */
+.profile-links {
+  line-height: 1.5;
+}
+
+
+/* ================================
+   Mobile layout
+   ================================ */
+
+@media (max-width: 700px) {
+
+  /* Stack the two columns vertically */
+  .columns {
+    display: block !important;
+  }
+
+  .column {
+    width: 100% !important;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Smaller, centered headshot */
+  .profile-photo {
+    display: block;
+    width: 140px;
+    max-width: 40vw;
+    height: auto;
+    margin: 0 auto 1rem auto;
+  }
+
+  /* Center the links underneath the photo */
+  .profile-links {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  /* Slightly smaller name on phones */
+  .profile-name {
+    font-size: 1.7em !important;
+  }
+
+  /* Prevent horizontal scrolling */
+  body {
+    overflow-x: hidden;
+  }
+}
